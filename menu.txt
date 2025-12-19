@@ -1,0 +1,7 @@
+C1001#Nasi Lemak#Food#37#9.50
+C1002#Chicken Chop#Food#30#12.90
+C1003#Ice Lemon Tea#Beverage#0#4.50
+C1004#Sky Juice#Beverage#180#2.0
+C1005#Mushroom Soup#Food#20#6.80
+C1006#Poison#Beverage#0#1000.33
+C1007#Roti Tissue#Food#35#10000.67
